@@ -458,8 +458,9 @@ class TransformerNetModel(nn.Module):
         # label_emb shape: (N, hidden_dim)
         # emb_x = self.dropout(emb_x)
 
+        x_out = emb_x
         for block in self.blocks:
-            x_out = block(emb_x, c, label_emb, pad_mask = mask)
+            x_out = block(x_out, c, label_emb, pad_mask = mask)
         x_out = self.final_layer(x_out, c, label_emb)
         
         return x_out
