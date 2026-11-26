@@ -293,7 +293,7 @@ if __name__ == "__main__":
     scheduler = get_linear_schedule_with_warmup(
         optimizer, 
         num_warmup_steps=warmup_steps, 
-        num_training_steps=config.training_num_epochs
+        num_training_steps=config.training_num_epochs*len(train_dataloader)
     )
 
     # ========================================================================================
