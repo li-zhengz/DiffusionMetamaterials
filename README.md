@@ -195,7 +195,7 @@ python dataGeneration/validity_check.py
 
 For questions or support, please contact:
 - **Author**: [Li Zheng](https://scholar.google.com/citations?user=dLCJjh4AAAAJ&hl=en)
-- **Email**: li.zheng@mavt.ethz.ch
+- **Email**: li.zheng.eth@gmail.com
 - **Institution**: [Mechanics and Materials Laboratory, ETH Zurich](https://mm.ethz.ch/)
 
 
